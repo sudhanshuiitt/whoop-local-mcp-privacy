@@ -8,9 +8,16 @@ that lets its owner request WHOOP data through Claude Desktop.
 It is not an official WHOOP or Anthropic product.
 
 ## Data accessed
-The integration requests read-only access to WHOOP recovery
-data. Any additional permissions will be described here before
-they are enabled.
+The integration requests read-only access to the following WHOOP data:
+
+- **Recovery** — recovery score, HRV, resting heart rate, SpO2, skin temperature
+- **Cycles** — daily physiological cycles and Strain
+- **Sleep** — sleep sessions, stages, performance, and respiratory rate
+- **Workouts** — workout activities, Strain, heart rate zones
+- **Profile** — name and email
+- **Body measurements** — height, weight, max heart rate
+
+The integration cannot create, modify, or delete any WHOOP data.
 
 ## Local processing and storage
 The integration is designed to run on the owner's Mac.
